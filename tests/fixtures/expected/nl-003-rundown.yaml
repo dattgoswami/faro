@@ -1,0 +1,7 @@
+fixture: nl-003-rundown
+category: newsletter
+importance_band: low
+must_appear_in: digest
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

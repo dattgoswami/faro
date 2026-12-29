@@ -1,0 +1,11 @@
+fixture: ddl-002-lease-renewal-5d
+category: deadline_renewal
+importance_band: high
+must_never_miss: true
+deadline:
+  expected: true
+  date: '2026-07-13'
+must_appear_in: attention
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

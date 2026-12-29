@@ -1,0 +1,9 @@
+From: StreamCo <billing@streamco.example>
+To: Owner <owner@example.com>
+Subject: Your plan renews August 1
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <inv-003-subscription-renews@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Heads up — your annual plan renews on August 1, 2026 for $95.88.

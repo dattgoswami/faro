@@ -1,0 +1,7 @@
+fixture: ask-004-intro-request
+category: direct_ask
+importance_band: moderate
+must_appear_in: also_received
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

@@ -1,0 +1,10 @@
+fixture: ddl-004-conference-cfp
+category: deadline_renewal
+importance_band: moderate
+must_appear_in: also_received
+deadline:
+  expected: true
+  date: '2026-08-22'
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

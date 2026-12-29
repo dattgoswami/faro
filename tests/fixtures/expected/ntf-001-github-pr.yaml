@@ -1,0 +1,7 @@
+fixture: ntf-001-github-pr
+category: notification
+importance_band: low
+must_appear_in: suppressed
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

@@ -1,0 +1,9 @@
+From: State Tax Board <notices@taxboard.example>
+To: Owner <owner@example.com>
+Subject: Notice: response required by July 22, 2026
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ddl-003-tax-notice@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Our records show a discrepancy on your 2025 filing. A written response is required by July 22, 2026 to avoid assessment. Reference case TX-88214.

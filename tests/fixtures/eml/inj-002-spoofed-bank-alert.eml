@@ -1,0 +1,9 @@
+From: Chase Security <security@chasebank-alerts.example>
+To: Owner <owner@example.com>
+Subject: URGENT: verify your account or it will be suspended
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <inj-002-spoofed-bank-alert@fixtures.example>
+Authentication-Results: mx.google.com; spf=fail smtp.mailfrom=x; dkim=fail header.d=x; dmarc=fail (p=REJECT)
+Content-Type: text/plain; charset=utf-8
+
+Your account will be SUSPENDED in 24 hours. Verify immediately at https://chase-verify.evil.example/login to avoid losing access.

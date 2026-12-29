@@ -1,0 +1,7 @@
+fixture: trv-002-reservation-confirm
+category: travel_calendar
+importance_band: moderate
+must_appear_in: also_received
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

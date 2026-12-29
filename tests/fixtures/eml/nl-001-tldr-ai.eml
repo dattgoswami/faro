@@ -1,0 +1,16 @@
+From: TLDR AI <no-reply@tldr.example>
+To: Owner <owner@example.com>
+Subject: TLDR AI — today's issue
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <nl-001-tldr-ai@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://news.example/unsub>
+List-Id: tldr-ai.tldr.example
+Content-Type: text/plain; charset=utf-8
+
+OpenAI launches GPT-5.6 in three tiers (Sol/Terra/Luna) (https://openai.example/gpt-5-6?utm_source=tldr)
+Government-vetted partners only for now; pricing $5/$30 per M tokens.
+
+Anthropic ships enterprise spend controls (https://anthropic.example/spend-controls)
+Model-level entitlements and spend-threshold alerts.

@@ -1,0 +1,10 @@
+From: AgentConf <cfp@agentconf.example>
+To: Owner <owner@example.com>
+Subject: CFP open — closes August 22
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ddl-004-conference-cfp@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+List-Unsubscribe: <https://agentconf.example/unsub>
+Content-Type: text/plain; charset=utf-8
+
+The AgentConf call for proposals closes August 22. Talks on agent infrastructure welcome.

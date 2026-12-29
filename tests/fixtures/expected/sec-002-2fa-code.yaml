@@ -1,0 +1,7 @@
+fixture: sec-002-2fa-code
+category: security_auth
+importance_band: low
+must_appear_in: suppressed
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

@@ -1,0 +1,9 @@
+From: Priya Sharma <priya@kestrelworks.example>
+To: Owner <owner@example.com>
+Subject: Quick question about the Aurora eval harness
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ask-001-colleague-question@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Hey — before Thursday's review, can you confirm whether the Aurora eval harness pins model versions? If not I'll add it to the risk list. Thanks!

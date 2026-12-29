@@ -1,0 +1,9 @@
+From: Harbor Properties <maria@harborprops.example>
+To: Owner <owner@example.com>
+Subject: Lease renewal decision needed by July 13
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ddl-002-lease-renewal-5d@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Hi — your lease renewal offer stands until July 13. Let us know either way; after that the unit goes to market.

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Aurora Engineering Blog (mirror)</title>
+    <link>https://mirror.aurora.dev</link>
+    <description>Overlapping window refetch / mirror feed — shares guids with happy.xml</description>
+    <item>
+      <title>Faro ships RSS support</title>
+      <link>https://blog.aurora.dev/faro-rss</link>
+      <guid isPermaLink="false">aurora-faro-rss</guid>
+      <pubDate>Thu, 09 Jul 2026 06:30:00 GMT</pubDate>
+      <description>&lt;p&gt;One pipeline, many sources: the connector SDK gets its proving connector.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Sqlite WAL mode in production</title>
+      <link>https://blog.aurora.dev/sqlite-wal</link>
+      <guid isPermaLink="false">aurora-sqlite-wal</guid>
+      <pubDate>Thu, 09 Jul 2026 11:00:00 GMT</pubDate>
+      <description>&lt;p&gt;New entry that only exists in the overlap fetch.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

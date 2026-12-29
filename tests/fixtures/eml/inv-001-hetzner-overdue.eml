@@ -1,0 +1,9 @@
+From: Hetzner Billing <no-reply@hetzner.example>
+To: Owner <owner@example.com>
+Subject: Invoice #4821 due July 11 (EUR 43.20)
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <inv-001-hetzner-overdue@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Invoice #4821 for EUR 43.20 is due on July 11, 2026. Auto-pay is not enabled for this account.

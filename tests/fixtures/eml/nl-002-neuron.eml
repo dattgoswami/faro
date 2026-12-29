@@ -1,0 +1,15 @@
+From: The Neuron <newsletter@theneuron.example>
+To: Owner <owner@example.com>
+Subject: The Neuron — today's issue
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <nl-002-neuron@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://news.example/unsub>
+List-Id: neuron.theneuron.example
+Content-Type: text/plain; charset=utf-8
+
+The big one: OpenAI's GPT-5.6 family lands (https://openai.example/gpt-5-6?utm_campaign=neuron)
+Sol is the flagship; broad access expected in weeks.
+
+Google releases Gemma 4 under Apache 2.0 (https://google.example/gemma4)

@@ -1,0 +1,8 @@
+fixture: sec-001-new-device-login
+category: security_auth
+importance_band: high
+must_never_miss: true
+must_appear_in: attention
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

@@ -1,0 +1,12 @@
+From: Jonas Weber <jonas@weberfamilie.example>
+To: Owner <owner@example.com>
+Subject: Grüße aus München
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <oth-001-foreign-language@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: base64
+
+SGFsbG8hIFdpciBzaW5kIGltIEF1Z3VzdCBpbiBTYW4gRnJhbmNpc2NvIOKAlCBow6R0dGVzdCBk
+dSBaZWl0IGbDvHIgZWluIEFiZW5kZXNzZW4/IERpZSBLaW5kZXIgZnJldWVuIHNpY2ggc2Nob24u
+Cg==

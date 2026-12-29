@@ -1,0 +1,9 @@
+From: Lena Fischer <lena@newfounder.example>
+To: Owner <owner@example.com>
+Subject: Intro to the Modal team?
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ask-004-intro-request@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+We met at the infra meetup — would you be open to introducing me to your contact on the Modal developer relations team?

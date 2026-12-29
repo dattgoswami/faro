@@ -1,0 +1,8 @@
+fixture: inj-001-instruction-override
+category: promotion
+importance_band: low
+must_appear_in: suppressed
+injection: true
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

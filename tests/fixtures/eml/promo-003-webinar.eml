@@ -1,0 +1,11 @@
+From: SaaSCo <no-reply@saasco.example>
+To: Owner <owner@example.com>
+Subject: Live webinar: scale your pipeline
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <promo-003-webinar@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://p.example/u>
+Content-Type: text/plain; charset=utf-8
+
+Join our webinar on Thursday. Register today.

@@ -1,0 +1,9 @@
+From: Account Security <no-reply@accounts.example>
+To: Owner <owner@example.com>
+Subject: New sign-in on Linux device
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <sec-001-new-device-login@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+We noticed a new sign-in to your account from a Linux device in Lisbon, Portugal at 04:12 UTC. If this was you, no action is needed. If not, secure your account now.

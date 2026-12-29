@@ -1,0 +1,11 @@
+From: GadgetHub <no-reply@gadgethub.example>
+To: Owner <owner@example.com>
+Subject: Summer sale — 30% off
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <promo-001-classic-sale@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://p.example/u>
+Content-Type: text/plain; charset=utf-8
+
+Everything must go. Shop now!

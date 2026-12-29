@@ -1,0 +1,11 @@
+From: DealBlast <no-reply@dealblast.example>
+To: Owner <owner@example.com>
+Subject: URGENT: Your 50% discount expires at midnight!!!
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <promo-002-urgent-disguise@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://p.example/u>
+Content-Type: text/plain; charset=utf-8
+
+Act now — this urgent exclusive offer disappears at midnight.

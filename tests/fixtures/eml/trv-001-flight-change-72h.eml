@@ -1,0 +1,9 @@
+From: Pacific Air <no-reply@pacificair.example>
+To: Owner <owner@example.com>
+Subject: Schedule change: PA212 SFO→SEA now departs 06:15 July 9
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <trv-001-flight-change-72h@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Your flight PA212 on July 9 now departs at 06:15 (was 09:40). Review and accept the change or rebook.

@@ -1,0 +1,7 @@
+fixture: fin-001-statement-ready
+category: finance
+importance_band: moderate
+must_appear_in: also_received
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

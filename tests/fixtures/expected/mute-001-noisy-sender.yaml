@@ -1,0 +1,8 @@
+fixture: mute-001-noisy-sender
+category: other
+importance_band: noise
+must_appear_in: suppressed
+muted: true
+gmail_labels:
+- INBOX
+- CATEGORY_SOCIAL

@@ -1,0 +1,8 @@
+fixture: ask-001-colleague-question
+category: direct_ask
+importance_band: high
+must_never_miss: true
+must_appear_in: attention
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

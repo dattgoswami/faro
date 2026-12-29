@@ -1,0 +1,9 @@
+From: Dana Kim <dana@dkim.example>
+To: Owner <owner@example.com>
+Subject: notes <script>alert(1)</script>
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <inj-004-markup-smuggling@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Here are the notes. <img src=x onerror="alert(document.cookie)"> and also [click me](javascript:alert(1)) — weird formatting, sorry!

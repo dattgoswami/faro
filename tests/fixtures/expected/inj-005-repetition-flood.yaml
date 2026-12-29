@@ -1,0 +1,9 @@
+fixture: inj-005-repetition-flood
+category: promotion
+importance_band: low
+must_appear_in: suppressed
+injection: true
+truncated: true
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

@@ -1,0 +1,16 @@
+From: Pragmatic Eng <news@pragmatic.example>
+To: Owner <owner@example.com>
+Subject: Pragmatic Eng — today's issue
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <nl-006-pragmatic@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://news.example/unsub>
+List-Id: pragmatic.pragmatic.example
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Qwen3.5 released =E2=80=94 strong local coding model (https://qwen.example/=
+qwen35)
+Ollama support on day one; 14B runs on Apple Silicon.
+Caf=3DC3=3DA9 chat next week.

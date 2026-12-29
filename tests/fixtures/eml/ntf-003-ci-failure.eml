@@ -1,0 +1,10 @@
+From: CircleCI <builds@circleci.example>
+To: Owner <owner@example.com>
+Subject: aurora: workflow failed on main
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ntf-003-ci-failure@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+Content-Type: text/plain; charset=utf-8
+
+Workflow test-and-deploy failed on main at commit ab12f.

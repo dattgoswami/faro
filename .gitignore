@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.egg-info/
+.local/
+eval_runs/
+.pytest_cache/
+.ruff_cache/
+token.json
+credentials.json
+client_secret*.json
+.DS_Store

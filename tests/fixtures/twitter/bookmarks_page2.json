@@ -1,0 +1,27 @@
+{
+  "data": [
+    {
+      "id": "1940211100998877441",
+      "conversation_id": "1940211100998877441",
+      "created_at": "2026-07-02T11:12:00.000Z",
+      "author_id": "u-devon",
+      "text": "Threads are just linked lists with feelings.",
+      "public_metrics": {"retweet_count": 3, "like_count": 41}
+    },
+    {
+      "id": "1939800776655443320",
+      "conversation_id": "1939800776655443320",
+      "created_at": "2026-07-01T07:30:00.000Z",
+      "author_id": "u-mira",
+      "text": "June recap: shipped the RSS connector, wrote zero HTTP clients doing it.",
+      "public_metrics": {"retweet_count": 17, "like_count": 230}
+    }
+  ],
+  "includes": {
+    "users": [
+      {"id": "u-mira", "username": "MiraBuilds", "name": "Mira Okafor"},
+      {"id": "u-devon", "username": "devon_ships", "name": "Devon Reyes"}
+    ]
+  },
+  "meta": {"result_count": 2}
+}

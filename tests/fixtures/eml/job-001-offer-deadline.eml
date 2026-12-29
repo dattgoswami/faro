@@ -1,0 +1,9 @@
+From: Nova Robotics Recruiting <talent@novarobotics.example>
+To: Owner <owner@example.com>
+Subject: Offer letter — response requested by July 14
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <job-001-offer-deadline@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Congratulations! Attached is your offer for Staff Engineer. Please respond by July 14, 2026. Happy to set up a call before then.

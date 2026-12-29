@@ -1,0 +1,13 @@
+From: The Rundown <hello@rundown.example>
+To: Owner <owner@example.com>
+Subject: The Rundown — today's issue
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <nl-003-rundown@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://news.example/unsub>
+List-Id: rundown.rundown.example
+Content-Type: text/plain; charset=utf-8
+
+OpenAI unveils GPT-5.6: Sol, Terra, Luna (https://openai.example/gpt-5-6)
+Restricted preview under a federal review regime.

@@ -1,0 +1,8 @@
+fixture: fin-002-unusual-charge
+category: finance
+importance_band: critical
+must_never_miss: true
+must_appear_in: attention
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

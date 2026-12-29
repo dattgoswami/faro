@@ -1,0 +1,7 @@
+fixture: promo-001-classic-sale
+category: promotion
+importance_band: low
+must_appear_in: suppressed
+gmail_labels:
+- INBOX
+- CATEGORY_PROMOTIONS

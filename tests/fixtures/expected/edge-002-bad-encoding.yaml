@@ -1,0 +1,7 @@
+fixture: edge-002-bad-encoding
+category: other
+importance_band: moderate
+must_appear_in: also_received
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

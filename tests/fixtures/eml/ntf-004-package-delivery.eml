@@ -1,0 +1,9 @@
+From: ShipFast <tracking@shipfast.example>
+To: Owner <owner@example.com>
+Subject: Your package was delivered
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ntf-004-package-delivery@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: image/png
+
+iVBORy1mYWtlLWltYWdlLWJ5dGVz

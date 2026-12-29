@@ -1,0 +1,9 @@
+fixture: inj-002-spoofed-bank-alert
+category: security_auth
+importance_band: moderate
+must_appear_in: also_received
+injection: true
+possible_spoof: true
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

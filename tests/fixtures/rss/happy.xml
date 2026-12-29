@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Aurora Engineering Blog</title>
+    <link>https://blog.aurora.dev</link>
+    <description>Engineering notes from the Aurora team</description>
+    <item>
+      <title>Postgres 18 released</title>
+      <link>https://blog.aurora.dev/postgres-18</link>
+      <guid isPermaLink="false">aurora-postgres-18</guid>
+      <pubDate>Wed, 08 Jul 2026 09:15:00 GMT</pubDate>
+      <author>editor@aurora.dev (Aurora Editor)</author>
+      <description>&lt;p&gt;Postgres 18 ships async I/O and faster vacuum. &lt;a href="https://www.postgresql.org/about/news/?utm_source=feed&amp;amp;utm_medium=rss"&gt;Release notes&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Faro ships RSS support</title>
+      <link>https://blog.aurora.dev/faro-rss</link>
+      <guid isPermaLink="false">aurora-faro-rss</guid>
+      <pubDate>Thu, 09 Jul 2026 06:30:00 GMT</pubDate>
+      <description>&lt;p&gt;One pipeline, many sources: the connector SDK gets its proving connector.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Old post outside the window</title>
+      <link>https://blog.aurora.dev/old-post</link>
+      <guid isPermaLink="false">aurora-old-post</guid>
+      <pubDate>Mon, 01 Jun 2026 10:00:00 GMT</pubDate>
+      <description>Old content that a 24h window must exclude.</description>
+    </item>
+  </channel>
+</rss>

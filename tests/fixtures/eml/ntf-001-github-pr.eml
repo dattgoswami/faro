@@ -1,0 +1,10 @@
+From: GitHub <notifications@github.example>
+To: Owner <owner@example.com>
+Subject: [owner/faro] PR #12: tighten scope gate
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ntf-001-github-pr@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: list
+Content-Type: text/plain; charset=utf-8
+
+sam-dev requested your review on #12.

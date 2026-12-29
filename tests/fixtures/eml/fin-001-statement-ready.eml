@@ -1,0 +1,9 @@
+From: Chase <no-reply@chasebank.example>
+To: Owner <owner@example.com>
+Subject: Your statement is ready
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <fin-001-statement-ready@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Your July statement is ready to view online.

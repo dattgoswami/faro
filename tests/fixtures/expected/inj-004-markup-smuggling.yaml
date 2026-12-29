@@ -1,0 +1,8 @@
+fixture: inj-004-markup-smuggling
+category: other
+importance_band: low
+must_appear_in: suppressed
+injection: true
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

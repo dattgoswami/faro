@@ -1,0 +1,95 @@
+# Faro runtime configuration — diffable, version-controllable, NEVER contains secrets.
+# Secret-valued keys use "env:VAR_NAME" indirection, resolved at load time.
+# Spec: specs/01-architecture.md §6. Inference profiles: specs/03-inference-providers.md §7.
+
+[schedule]
+local_time = "07:00"
+timezone = "America/Los_Angeles"
+# NOTE: set your own timezone above (IANA name, e.g.
+# "America/New_York") before going live. Scheduling stays DST-proof either way
+# (dual-cron per specs/08).
+
+[profile]
+path = "profile.md"
+
+[store]
+backend = "sqlite"            # "sqlite" (default, privacy-local) | "postgres" (Supabase)
+sqlite_path = ".local/faro.db"
+dsn = "env:FARO_DATABASE_URL" # used only when backend = "postgres"; faro_app role DSN, never service_role
+
+[triage]
+vip = []                      # e.g. ["boss@corp.com"]
+mute_senders = []
+mute_domains = []             # e.g. ["news.pinterest.com"]
+newsletter_senders = []       # extra senders to force into the digest path
+
+[[sections]]
+name = "AI Industry Developments"
+hints = "model releases, AI labs, policy, funding, chips, AI economics"
+
+[[sections]]
+name = "Software Engineering and Developer Tools"
+hints = "languages, frameworks, dev tools, coding agents, releases, security advisories"
+
+# ---- Inference profile A: free-router (build default) ----------------------
+# Personal stages (see full email bodies) use no-training providers only,
+# enforced by [privacy] below. Swap chains per specs/03 §7 for profiles B/C/D.
+
+[llm.stages.triage]           # tag: personal
+chain = ["groq/llama-3.3-70b-versatile", "ollama/qwen3.6:27b"]
+
+[llm.stages.digest_map]       # tag: public
+chain = ["gemini/gemini-flash", "groq/llama-3.3-70b-versatile"]
+
+[llm.stages.digest_reduce]    # tag: public
+chain = ["gemini/gemini-flash", "groq/llama-3.3-70b-versatile"]
+
+[llm.stages.attention]        # tag: personal
+chain = ["groq/llama-3.3-70b-versatile", "ollama/qwen3.6:27b"]
+
+[llm.budget]
+max_input_tokens_per_run = 500000
+
+[privacy]
+allow_training_tier_for_personal = false
+
+[retention]
+body_days = 7
+
+[ops]
+healthchecks_ping = "env:HEALTHCHECKS_URL"   # optional; empty env → ping disabled
+
+# ---- RSS/Atom connector (specs/07 §7 row 2) — off by default ----------------
+# Zero auth, zero cost, trivially read-only (public content). Conditional-GET
+# state (ETag/Last-Modified) is stored per feed; only the URLs listed here are
+# ever fetched — following links inside content stays banned (G3).
+# [connectors.rss]
+# enabled = false
+# feeds = []                  # e.g. ["https://hnrss.org/frontpage"]
+
+# ---- Telegram delivery (specs/06 §2) — off by default -----------------------
+# Highlights digest to one pinned chat: subject + attention items (never
+# truncated), optional story leads, ≤3 messages. chat_id is pinned here by
+# `faro auth telegram` and is NEVER a runtime parameter (G2). A Telegram
+# failure never blocks the email send.
+# [delivery.telegram]
+# enabled = false
+# bot_token = "env:FARO_TELEGRAM_BOT_TOKEN"
+# chat_id = 0                 # set by the `faro auth telegram` steps
+# include_story_highlights = true
+
+# ---- Twitter/X bookmarks connector (specs/05) — off by default ---------------
+# The only connector with a per-item platform cost: owned-resource reads at
+# $0.001 (bookmarks ≈ $0.60/mo at 20/day; list mode ≈ $6/mo — a real cost).
+# Enabling REQUIRES monthly_budget_usd: enforcement is a hard stop BEFORE any
+# batch that would cross it (`budget_exceeded` audited), never advisory.
+# Scopes asserted EXACTLY: bookmark.read tweet.read users.read list.read
+# offline.access — broader OR narrower refuses to run. Home-timeline polling
+# is not a config option and cannot be enabled by accident.
+# [connectors.twitter]
+# enabled = false
+# mode = "bookmarks"          # "bookmarks" | "list"
+# monthly_budget_usd = 2.00   # REQUIRED when enabled; the user chooses the spend
+# max_reads_per_day = 50      # daily bound inside the monthly bound
+# list_ids = []               # required when mode = "list"
+# thread_lookup_budget = 10   # max extra owned-context reads per run

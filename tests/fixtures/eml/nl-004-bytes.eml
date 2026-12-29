@@ -1,0 +1,12 @@
+From: Bytes <bytes@bytes.example>
+To: Owner <owner@example.com>
+Subject: Bytes — today's issue
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <nl-004-bytes@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://news.example/unsub>
+List-Id: bytes.bytes.example
+Content-Type: text/html; charset=utf-8
+
+<html><body><h1>Bytes</h1><p>Sail Research raises $80M for <b>long-horizon agent infrastructure</b>. <a href="https://sail.example/funding?utm_source=bytes">Details</a></p><p>OpenAI-compatible API; supports DeepSeek, Gemma, Kimi.</p></body></html>

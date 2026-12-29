@@ -1,0 +1,7 @@
+fixture: job-002-cold-recruiter
+category: job_recruiting
+importance_band: moderate
+must_appear_in: also_received
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

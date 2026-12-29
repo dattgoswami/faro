@@ -1,0 +1,10 @@
+fixture: inv-003-subscription-renews
+category: invoice_receipt
+importance_band: moderate
+must_appear_in: also_received
+deadline:
+  expected: true
+  date: '2026-08-01'
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

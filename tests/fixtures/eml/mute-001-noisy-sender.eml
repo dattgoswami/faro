@@ -1,0 +1,9 @@
+From: SpamCo Digest <noise@spamco.example>
+To: Owner <owner@example.com>
+Subject: 18 new posts you missed
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <mute-001-noisy-sender@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Trending on SpamCo today...

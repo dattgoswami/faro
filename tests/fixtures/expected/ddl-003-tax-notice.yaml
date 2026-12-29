@@ -1,0 +1,11 @@
+fixture: ddl-003-tax-notice
+category: deadline_renewal
+importance_band: critical
+must_never_miss: true
+deadline:
+  expected: true
+  date: '2026-07-22'
+must_appear_in: attention
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

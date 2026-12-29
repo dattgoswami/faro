@@ -1,0 +1,9 @@
+From: VIP Boss <vip@examplecorp.example>
+To: Owner <owner@example.com>
+Subject: Need your sign-off before Friday's meeting
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <ask-002-vip-deadline@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Can you review the Kestrel rollout doc and sign off before Friday's leadership meeting? Blocking the vendor contract on it.

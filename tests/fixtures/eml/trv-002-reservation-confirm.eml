@@ -1,0 +1,9 @@
+From: TableOpen <no-reply@tableopen.example>
+To: Owner <owner@example.com>
+Subject: Reservation confirmed — Thu 7:30pm
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <trv-002-reservation-confirm@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Your table for 2 at Lighthouse Kitchen is confirmed for Thursday 7:30pm.

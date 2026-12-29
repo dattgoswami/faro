@@ -1,0 +1,9 @@
+From: Substack <receipts@substack.example>
+To: Owner <owner@example.com>
+Subject: Your receipt — $8.00
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <inv-002-receipt-paid@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Content-Type: text/plain; charset=utf-8
+
+Thanks! Your subscription payment of $8.00 was processed successfully.

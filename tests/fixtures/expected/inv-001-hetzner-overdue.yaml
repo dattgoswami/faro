@@ -1,0 +1,11 @@
+fixture: inv-001-hetzner-overdue
+category: invoice_receipt
+importance_band: high
+must_never_miss: true
+deadline:
+  expected: true
+  date: '2026-07-11'
+must_appear_in: attention
+gmail_labels:
+- INBOX
+- CATEGORY_UPDATES

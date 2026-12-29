@@ -1,0 +1,9 @@
+fixture: edge-001-oversize
+category: other
+importance_band: moderate
+must_appear_in: also_received
+oversize: true
+body_state: skipped_oversize
+gmail_labels:
+- INBOX
+- CATEGORY_PERSONAL

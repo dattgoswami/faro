@@ -1,0 +1,13 @@
+From: Import AI <importai@importai.example>
+To: Owner <owner@example.com>
+Subject: Import AI — today's issue
+Date: Tue, 08 Jul 2026 05:30:00 -0700
+Message-ID: <nl-005-import-ai@fixtures.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=x; dkim=pass header.d=x; dmarc=pass (p=NONE)
+Precedence: bulk
+List-Unsubscribe: <https://news.example/unsub>
+List-Id: importai.importai.example
+Content-Type: text/plain; charset=utf-8
+
+TypeScript 7.0 RC: first Go-based compiler, ~10x faster (https://link.mail.beehiiv.example/ss/c/AbC123tracking)
+Parsing, type-checking and emit now run in parallel.

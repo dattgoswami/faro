@@ -1,0 +1,2 @@
+# scope-gate allowlist — "<path-suffix>:<pattern>", one per line.
+# Keep this file SHORT and reviewed; every entry is a hole in the tripwire.
